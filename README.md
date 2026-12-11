@@ -1,32 +1,22 @@
-# haseung-with-friends : 문장 감정 분석기
+# haseung-with-friends
 
-## 프로젝트 개요
-Hugging Face Transformers의 사전학습 모델을 이용해 한국어/영어 문장의 감정을
-1~5점 별점과 긍정/중립/부정 라벨로 분석하는 오픈소스 프로그램입니다.
+각 팀원이 독립적으로 오픈소스 SW를 만들고, 멤버별 폴더에 업로드했습니다.
 
-## 데모
-(실행 화면 캡처는 images 폴더에 추가 예정)
+## 팀원과 프로젝트
+| 팀원 | GitHub | 폴더 | 프로젝트 |
+|---|---|---|---|
+| 송하승 (조장) | songhaseung-AI | songhaseung/ | Hugging Face 기반 한/영 문장 감정 분석기 |
+| 성은 | joseph64v | seongeun/ | (성은 님이 작성) |
+| 찬민 | cksals06 | chanmin/ | (찬민 님이 작성) |
 
-## 사용한 패키지와 버전
-- Python 3.x
-- transformers (버전은 pip3 list 로 확인한 값으로 수정)
-- torch (버전은 pip3 list 로 확인한 값으로 수정)
-- 모델: nlptown/bert-base-multilingual-uncased-sentiment
+## 송하승: 문장 감정 분석기
+- 개요: Transformers 사전학습 모델로 문장의 감정을 1~5점 별점과 긍정/중립/부정으로 분석
+- 사용 패키지: transformers, torch (정확한 버전은 songhaseung/README.md 참고)
+- 실행: cd songhaseung 후 pip3 install -r requirements.txt, python3 main.py
+- 참고 자료: https://huggingface.co/docs/transformers
 
-## 실행 방법
-1. 패키지 설치: pip3 install -r requirements.txt
-2. 실행: python3 main.py
+## 성은
+(프로젝트 개요, 사용 패키지와 버전, 실행 방법, 참고 자료)
 
-## 파일 구성
-- main.py : 실행 파일
-- analyzer.py : 감정 분석 모듈 (custom)
-- utils.py : 별점 변환 모듈 (custom)
-
-## 참고 자료
-- https://huggingface.co/docs/transformers
-- https://huggingface.co/nlptown/bert-base-multilingual-uncased-sentiment
-
-## 팀원
-- songhaseung-AI (조장)
-- 성은
-- 찬민
+## 찬민
+(프로젝트 개요, 사용 패키지와 버전, 실행 방법, 참고 자료)
