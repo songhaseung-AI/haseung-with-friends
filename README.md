@@ -21,7 +21,7 @@
 - 실행 방법: cd seongeun 후 pip3 install -r requirements.txt, python3 main.py 사진.jpg (웹캠: python3 main.py --webcam)
 - 참고 자료: https://docs.opencv.org/4.x/db/d28/tutorial_cascade_classifier.html
 
-## 찬민
+## 찬민: 텍스트 길이·단어 수·미리보기 분석기
 - 개요: 입력 문장의 글자 수, 단어 수, 미리보기를 계산해 출력하는 파이썬 모듈 (`chanmin/app.py`)
 - 사용 패키지 및 버전: Python 3.9 이상 (표준 라이브러리만 사용, 외부 패키지 없음)
 - 실행 방법: `python3 chanmin/app.py`
